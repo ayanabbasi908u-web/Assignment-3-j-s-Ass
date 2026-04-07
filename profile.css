@@ -1,0 +1,147 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.nav-bar{
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+.nav-logo{
+    font-size: 35px;
+    color: #0a66c2;
+}
+.nav-logo img{
+    cursor: pointer;
+}
+.search{
+    display: flex;
+    align-items: center;
+    background: #eef3f8;
+    padding: 5px 10px;
+    border-radius: 7px;
+}
+.search input{
+    border: none;
+    background: transparent;
+    outline: none;
+    margin-left: 5px;
+    font-size: 22px;
+}
+.icons{
+    display: flex; 
+    list-style: none;
+    gap: 80px;
+}
+.icons li{
+     display: flex; 
+    flex-direction: column;
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+}
+.icons li{
+    font-size: 23px;
+}
+.icons li:hover{
+    color: #0a66c2;
+}
+.icons img{
+    border-radius: 50%;
+    cursor: pointer;
+}
+.container{
+    height: 500px;
+    width: 850px;
+      background: #fff;
+  border-radius: 8px;
+  box-shadow:  0 4px 12px rgba(0, 0, 0, 0.18);
+  padding: 16px;
+  margin: 60px;
+  margin-left: 40px;
+  cursor: pointer;
+  
+}
+js{
+    color: #0a66c2;
+}
+.box1{
+   width: fit-content;
+    background-color: #555;
+}
+.box1 img{
+     border-radius: 50%;
+}
+.box2{
+    font-size: 18px;
+}
+.edc{
+    display: flex;
+    margin-left: 600px;
+    margin-top: -90px;
+    gap: 11px;
+}
+.edc img{
+    border-radius: 18px;
+}
+.butoon{
+    margin-top: 100px;
+   width: 100px;
+   display: flex ;
+   gap: 100px;
+   
+}
+.butoon button{
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #0a66c2;
+    color: #fff;
+    cursor: pointer;
+}
+button:hover{
+    background-color: chartreuse;
+}
+.box6{
+    width: 400px;
+    height: 90px;
+    border-radius:  0 4px 12px rgba(0, 0, 0, 0.18) ;
+    background-color: #ddd;
+    margin-top: 70px;
+    border-radius: 10px;
+}
+.box7{
+    font-size: 22px;
+    margin-left: 10px;
+    padding: 10px;
+    
+}
+.tg{
+    color: #0a66c2;
+}
+.box8{
+    margin-left: 410px;
+     width: 400px;
+    height: 90px;
+    border-radius:  0 4px 12px rgba(0, 0, 0, 0.18) ;
+    background-color: #ddd;
+    margin-top: -80px;
+    border-radius: 10px;
+}
+.box9{
+     font-size: 21px;
+    margin-left: 10px;
+    padding: 10px;
+}
+.cs{
+    color: #0a66c2;
+}
+.box8:hover{
+    background-color: #eef3f8;
+}
+.box6:hover{
+     background-color: #eef3f8;
+}
